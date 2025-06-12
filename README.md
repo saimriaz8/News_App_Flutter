@@ -21,7 +21,7 @@ A modern, responsive, and user-friendly **News App** built using **Flutter**. St
 - **Flutter** (UI Toolkit)
 - **Dart** (Language)
 - **Firebase Auth** *(planned for secure login)*  
-- **Provider / Riverpod** *(for state management - optional)*
+- **Provider** *(for state management - optional)*
 
 ---
 
@@ -29,5 +29,5 @@ A modern, responsive, and user-friendly **News App** built using **Flutter**. St
 
 1. **Clone the repo**
    ```bash
-   git clone https://github.com/your-username/flutter-news-app.git
+   git clone https://github.com/saimriaz8/News_App_Flutter
    cd flutter-news-app
